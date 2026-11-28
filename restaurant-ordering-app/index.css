@@ -1,6 +1,7 @@
 body {
     font-weight: 400;
     font-family: Smythe, sans-serif;
+    color: #1c1c1c;
 }
 
 body,
@@ -28,7 +29,7 @@ main {
 header {
     position: relative;
     margin-bottom: 50px;
-    height: 200px;
+    height: 167px;
     overflow: hidden;
     color: white;
     font-size: 1.375rem;
@@ -97,4 +98,64 @@ h1 {
 .menu-item-price {
     margin: 10px 0 0 0;
     font-size: 1.25rem;
+}
+
+.cart {
+    text-align: center;
+    padding: 25px 50px;
+}
+
+.cart-item {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.cart-item-cost {
+    margin-left: auto;
+    font-family: Smythe, sans-serif;
+    font-size: 20px;
+}
+
+h2, .cart-item-name {
+    font-family: Smythe, sans-serif;
+    font-size: 28px;
+}
+
+.btn-cart-remove {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 12px;
+    color: #bbbbbb;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 28px;
+    border-top: 2px solid #3c3c3c;
+    padding: 25px 0;
+}
+
+.btn-order {
+    display: inline-block;
+    padding: 18px 0;
+    width: 100%;
+    background-color: #16DB99;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.btn-order:hover {
+    border: 2px solid #16DB99;
+    color: #16DB99;
+    background-color: white;
 }
