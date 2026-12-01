@@ -54,10 +54,12 @@ a:active{
 
 .btn {
     display: inline-block;
-    padding: 10px 20px;
+    padding: 0.5em 1em;
+    margin-right: 0.5em;
+    margin-bottom: 1em;
     border-radius: 4.6px;
     font-weight: 500;
-    font-size: 18px;
+    font-size: 1.125em;
     text-decoration: none;
 }
 
