@@ -3,7 +3,7 @@
     <head>
         <!-- css -->
         <link rel="stylesheet" href="index.css">
-        
+
         <!-- GOOGLE FONTS -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,23 +24,23 @@
             </header>
             <section id="menu" class="menu">
             </section>
-            <section id="cart" class="cart">
+            <section id="cart-el" class="cart hidden">
                 <h2>Your Order</h2>
-                <div class="cart-item">
-                    <p class="cart-item-name">Pizza</p>
-                    <button class="btn-cart-remove">Remove</button>
-                    <p class="cart-item-cost">$14</p>
+                <div id="cart-items">
                 </div>
-                <div class="cart-item">
-                    <p class="cart-item-name">Beer</p>
-                    <button class="btn-cart-remove">Remove</button>
-                    <p class="cart-item-cost">$12</p>
-                </div>
-                <div class="cart-total">
-                    <p class="cart-total-text">Total price:</p>
-                    <p class="cart-total-price">$26</p>
-                </div>
-                <button class="btn-order">Complete Order</button>
+                <button class="btn btn-order">Complete Order</button>
+            </section>
+            <section class="hidden" id="modal">
+                <h2>Enter card details</h2>
+                <form>
+                    <input id="name" type="text" aria-label="Your name." placeholder="Enter your name" required>
+                    <input type="text" aria-label="Your credit card number" placeholder="Enter card number" required>
+                    <input type="text" aria-label="Your credit card CVV" placeholder="Enter CVV" required>
+                    <button class="btn btn-pay" type="submit">Pay</button>
+                </form>
+            </section>
+            <section id="thanks" class="hidden">
+                <p id="thanks-message"></p>
             </section>
         </main>
         <script type="module" src="index.js"></script>
