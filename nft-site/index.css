@@ -1,4 +1,4 @@
-body{
+body {
     color: #2b283a;
     font-family: 'Roboto', sans-serif;
     margin: 0;
@@ -6,27 +6,27 @@ body{
 
 /* typography */
 
-h1, 
-h3{
+h1,
+h3 {
     margin: 0;
 }
 
-h1{
+h1 {
     color: whitesmoke;
     font-size: 2.25rem;
 }
 
-h2{
+h2 {
     color: #451c7a;
     font-size: 1.75rem;
     margin-top: 0;
 }
 
-h3{
+h3 {
     font-size: 1.25rem;
 }
 
-p{
+p {
     line-height: 1.5;
 }
 
@@ -42,13 +42,13 @@ p{
 
 /* links */
 
-a{
+a {
     color: #ef5839;
-    text-decoration: underline dotted; 
+    text-decoration: underline dotted;
 }
 
-a:hover, 
-a:active{
+a:hover,
+a:active {
     color: #d4b44c;
 }
 
@@ -86,45 +86,45 @@ a:active{
 
 /* layout */
 
-header, 
-section, 
-footer{
-    padding: 2.875em 0;
+header,
+section,
+footer {
+    padding: 1.25em 0;
 }
 
-header, 
-.section-two{
+header,
+.section-two {
     background-color: #5f29a3;
 }
 
-.section-two{
+.section-two {
     color: whitesmoke;
 }
 
-.container{
+.container {
     width: 90%;
     max-width: 800px;
     margin: 0 auto;
 }
 
-.main-image{
-    width:100%;
+.main-image {
+    width: 100%;
     display: block;
     max-width: 640px;
     margin: 0 auto 2em;
 }
 
-.section-two-image-container{
+.section-two-image-container {
     display: flex;
     flex-direction: column;
 }
 
-.feature-image{
+.feature-image {
     border-radius: 4.6px;
     margin-bottom: 1em;
 }
 
-footer{
+footer {
     text-align: center;
     color: #5f29a3;
 }
@@ -139,5 +139,14 @@ footer{
 
     .feature-image {
         width: 48.8%;
+    }
+}
+
+@media (min-width: 768px) {
+
+    header,
+    section,
+    footer {
+        padding: 2.875em 0;
     }
 }
