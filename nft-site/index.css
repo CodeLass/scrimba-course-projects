@@ -53,9 +53,9 @@ a:active {
 }
 
 .btn {
-    display: inline-block;
+    display: block;
+    text-align: center;
     padding: 0.5em 1em;
-    margin-right: 0.5em;
     margin-bottom: 1em;
     border-radius: 4.6px;
     font-weight: 500;
@@ -148,5 +148,10 @@ footer {
     section,
     footer {
         padding: 2.875em 0;
+    }
+
+    .btn {
+        display: inline-block;
+        margin-right: 0.5em;
     }
 }
