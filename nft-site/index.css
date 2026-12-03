@@ -180,6 +180,17 @@ ul {
         padding: 2.875em 0;
     }
 
+    header .container,
+    nav ul {
+        display: flex;
+        gap: 1.25em;
+    }
+    
+    header .container {
+        justify-content: space-between;
+        align-items: center;
+    }
+
     .btn {
         display: inline-block;
         margin-right: 0.5em;
