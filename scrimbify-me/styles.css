@@ -22,12 +22,20 @@ h1 {
 }
 
 /* =================
+    Flex Containers
+   ================= */
+
+.intro,
+.main-content {
+    display: flex;
+    flex-direction: column;
+}
+
+/* =================
     Intro
    ================= */
    
 .intro {
-    display: flex;
-    flex-direction: column;
     justify-content: center;
     text-align: center;
     min-height: 250px;
@@ -38,6 +46,22 @@ h1 {
 /* ====================
     Main content
    ==================== */
+
+.main-content {
+    align-items: center;
+    padding-top: 2.5em;
+    padding-left: 2em;
+    padding-right: 2em;
+}
+
+.main-content p {
+    text-align: start;
+}
+
+.img-main {
+    width: 120px;
+    border-radius: 50%;
+}
 
 
 /* =================
