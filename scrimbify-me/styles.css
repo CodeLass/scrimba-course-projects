@@ -25,6 +25,7 @@ p {
 }
 
 .beta-text,
+.top-text,
 .subheading {
     text-transform: uppercase;
 }
@@ -37,6 +38,13 @@ p {
     color: #575757;
     font-weight: 900;
     margin-bottom: 0.5em;
+}
+
+.top-text {
+    font-size: 0.875rem;
+    font-weight: 900;
+    padding-top: 0.25em;
+    border-top: 5px solid;
 }
 
 .fine-print {
