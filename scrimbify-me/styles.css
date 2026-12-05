@@ -45,6 +45,8 @@ p {
     font-weight: 900;
     padding-top: 0.25em;
     border-top: 5px solid;
+    order: -1;
+    margin: 0 auto;
 }
 
 .fine-print {
@@ -70,12 +72,13 @@ p {
    ================= */
 
 .intro {
-    justify-content: center;
+    justify-content: space-between;
     text-align: center;
     min-height: 250px;
     color: #fff;
     background: #9480e4 url('images/intro-bg.png');
     background-size: cover;
+    padding-bottom: 1.5em;
 }
 
 /* ====================
@@ -95,7 +98,6 @@ p {
     width: 120px;
     border-radius: 50%;
 }
-
 
 /* =================
     Form
