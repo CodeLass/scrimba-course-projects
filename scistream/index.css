@@ -4,6 +4,35 @@ html, body {
     font-family: 'Manrope', sans-serif;
 }
 
+body {
+    margin: 1em;
+}
+
+/* =================
+    Layout
+   ================= */
+
+main {
+    display: grid;
+    gap: 1em;
+    grid-template-columns: 1fr;
+}
+
+@media (min-width: 500px) {
+    main {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .technology,
+    .health {
+        grid-column: span 2;
+    }
+
+    .nasa {
+        grid-row: span 2;
+    }
+}
+
 /* =================
     Article Card 
    ================= */
