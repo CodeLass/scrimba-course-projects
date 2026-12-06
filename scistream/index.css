@@ -4,33 +4,16 @@ html, body {
     font-family: 'Manrope', sans-serif;
 }
 
-body {
-    margin: 1em;
-}
-
 /* =================
-    Layout
+    Site Layout 
    ================= */
 
-.technology {
-    grid-area: tech;
-}
 
-.environment {
-    grid-area: envi;
-}
 
-.nasa {
-    grid-area: nasa;
-}
 
-.physics {
-    grid-area: phys;
-}
-
-.health {
-    grid-area: heal;
-}
+/* =================
+    Main Element Layout
+   ================= */
 
 main {
     display: grid;
@@ -62,6 +45,26 @@ main {
             'tech tech tech tech tech tech envi envi envi nasa nasa nasa'
             'phys phys phys heal heal heal heal heal heal nasa nasa nasa';
     }
+}
+
+.technology {
+    grid-area: tech;
+}
+
+.environment {
+    grid-area: envi;
+}
+
+.nasa {
+    grid-area: nasa;
+}
+
+.physics {
+    grid-area: phys;
+}
+
+.health {
+    grid-area: heal;
 }
 
 /* =================
