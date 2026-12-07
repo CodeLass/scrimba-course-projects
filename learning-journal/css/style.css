@@ -31,10 +31,6 @@ body {
     font-size: 16;
 }
 
-.container {
-    max-width: 600px;
-}
-
 header {
     display: flex;
     align-items: center;
@@ -82,6 +78,7 @@ header a:focus {
 
 .hero-article {
     position: absolute;
+    max-width: 600px;
     color: white;
     left: 1em;
     bottom: 1em;
