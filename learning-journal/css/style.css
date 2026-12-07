@@ -72,8 +72,32 @@ header a:focus {
 }
 
 .hero {
+    position: relative;
     height: 293px;
     background-image: url('../images/laptop-dark.jpg');
     background-size: cover;
-    background-position: center;
+    background-position: center;  
+    background-color: black; 
+}
+
+.hero-article {
+    position: absolute;
+    color: white;
+    left: 1em;
+    bottom: 1em;
+}
+
+.hero-date {
+    font-size: 0.75rem;
+    margin: 0;
+}
+
+.hero-title {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 0.25em 0;
+}
+
+.hero-intro {
+    margin: 0;
 }
