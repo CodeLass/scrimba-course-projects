@@ -36,11 +36,12 @@ header {
     align-items: center;
     margin: 0 0.5em;
     gap: 0.2em;
+    color: #0e0e0e;
 }
 
-header h1 {
+header p {
     font-family: 'Roboto', sans-serif;
-    font-weight: bold;
+    font-weight: 700;
     font-size: 0.875rem;
 }
 
@@ -48,8 +49,9 @@ header a {
     text-decoration: none;
     font-weight: 600;
     font-size: 0.75rem;
-    color: #0E0E0E;
-    margin-right: 0.5em;
+    color: #0e0e0e;
+    margin-left: 1.3em;
+    text-transform: uppercase;
 }
 
 header a:hover,
@@ -70,10 +72,18 @@ header a:focus {
 .hero {
     position: relative;
     height: 293px;
-    background-image: url('../images/laptop-dark.jpg');
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url('../images/laptop-dark.jpg');
     background-size: cover;
     background-position: center;  
-    background-color: black; 
+    background-color: black;
+}
+
+.hero-link {
+    position: absolute;
+    inset: 0;
+    display: block;
 }
 
 .hero-article {
