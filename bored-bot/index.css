@@ -1,0 +1,26 @@
+body {
+    /* uigradients.com */
+    background: #bdc3c7; /* fallback for old browsers */
+    background: -webkit-linear-gradient(to top, #2c3e50, #bdc3c7); /* chrome 10-25, safari 5.1-6 */
+    background: linear-gradient(to top, #2c3e50, #bdc3c7); /* W3C, IE 10+/ Edge, Firefox 16+, 
+    Chrome 26+, Opera 12+, Safari 7+ */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Oxygen, sans-serif;
+}
+
+button {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: red;
+    border: 1px solid darkred;
+    cursor: pointer;
+}
+
+.got-idea {
+    background: #8a2be2;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(to bottom, #f8f8ff, #ffa500, #8a2be2);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to bottom, #f8f8ff, #ffa500, #8a2be2); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
