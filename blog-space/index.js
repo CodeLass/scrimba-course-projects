@@ -13,3 +13,17 @@ fetch('https://apis.scrimba.com/jsonplaceholder/posts')
 
         document.getElementById('blog-list').innerHTML = html;
     })
+
+const form = document.getElementById('new-post')
+
+form.addEventListener('submit', (e) => {
+    e.preventDefault()
+    const postTitle = document.getElementById('post-title').value 
+    const postBody = document.getElementById('post-body').value
+    const data = {
+        title: postTitle,
+        body: postBody
+    }
+    form.reset()
+    console.log(data)
+})
