@@ -35,6 +35,18 @@ form.addEventListener('submit', (e) => {
 
     fetch('https://apis.scrimba.com/jsonplaceholder/posts', options)
         .then (res => res.json())
-        .then (data => console.log(data))
+        .then (post => {
+            const blogList = document.getElementById('blog-list')
+            let html = blogList.innerHTML
+
+            html = `
+                <h3>${post.title}</h3>
+                <p>${post.body}</p>
+                <hr />
+                ${blogList.innerHTML}
+            ` 
+
+            blogList.innerHTML = html
+        })
     form.reset()
 })
